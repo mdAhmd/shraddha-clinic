@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Aroop Singh | Shraddha Clinic Seoni</title>
+    
+    <!-- Tailwind CSS 4 -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@300;400;600;800&family=Instrument+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        :root {
+            --bg-color: #0a0a0c;
+            --accent-color: #2dd4bf; /* Emerald/Teal accent */
+            --card-bg: rgba(255, 255, 255, 0.03);
+            --border-color: rgba(255, 255, 255, 0.08);
+        }
+        
+        body {
+            font-family: 'Instrument Sans', sans-serif;
+            background-color: var(--bg-color);
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1, h2, h3, .font-display {
+            font-family: 'Bricolage Grotesque', sans-serif;
+        }
+
+        .glass {
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--border-color);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #ffffff 30%, #2dd4bf 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .btn-glow:hover {
+            box-shadow: 0 0 20px rgba(45, 212, 191, 0.3);
+        }
+
+        /* Smooth reveal on scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="selection:bg-teal-500/30">
+
+    <!-- Navbar -->
+    <header class="fixed top-0 w-full z-50 p-4">
+        <div class="max-w-5xl mx-auto glass rounded-2xl px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 bg-teal-500 rounded-lg flex items-center justify-center">
+                    <i data-lucide="plus" class="text-black w-5 h-5 font-bold"></i>
+                </div>
+                <span class="font-display font-bold text-lg tracking-tight">SHRADDHA CLINIC</span>
+            </div>
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-white/60">
+                <a href="#about" class="hover:text-teal-400 transition-colors">Doctor</a>
+                <a href="#services" class="hover:text-teal-400 transition-colors">Services</a>
+                <a href="#contact" class="hover:text-teal-400 transition-colors">Location</a>
+            </nav>
+            <a href="tel:09713529653" class="bg-white text-black px-5 py-2 rounded-xl text-sm font-bold hover:scale-105 transition-transform">
+                Call Now
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="pt-32 pb-20 px-4">
+        <div class="max-w-5xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="reveal active">
+                    <div class="flex items-center space-x-2 text-teal-400 mb-6 font-bold text-sm tracking-widest uppercase">
+                        <span class="w-2 h-2 bg-teal-400 rounded-full animate-pulse"></span>
+                        <span>General Physician & Skin Specialist</span>
+                    </div>
+                    <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight gradient-text">
+                        Dr. Aroop Singh
+                    </h1>
+                    <p class="text-lg text-white/50 mb-10 max-w-lg leading-relaxed">
+                        Dedicated to providing the best medical and dermatological care in Seoni city. Over 10,000+ happy patients treated with 100% satisfaction.
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-4 mb-12">
+                        <a href="#appointment" class="btn-glow bg-teal-500 text-black px-8 py-4 rounded-2xl font-bold flex items-center space-x-2 transition-all">
+                            <span>Book Appointment</span>
+                            <i data-lucide="calendar" class="w-4 h-4"></i>
+                        </a>
+                        <div class="flex items-center px-4 py-3 glass rounded-2xl space-x-3">
+                            <div class="flex -space-x-2">
+                                <img src="https://i.pravatar.cc/100?u=1" class="w-8 h-8 rounded-full border-2 border-zinc-900" alt="">
+                                <img src="https://i.pravatar.cc/100?u=2" class="w-8 h-8 rounded-full border-2 border-zinc-900" alt="">
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold leading-none">4.9 Stars</p>
+                                <p class="text-[10px] text-white/40 uppercase">40+ Reviews</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile Pic Area -->
+                <div class="relative reveal active" style="transition-delay: 0.2s;">
+                    <div class="aspect-[4/5] bg-zinc-800 rounded-[2.5rem] overflow-hidden border-4 border-white/5 relative">
+                        <!-- Placeholder for Dr. Aroop Singh's actual photo -->
+                        <img src="https://images.pexels.com/photos/32260065/pexels-photo-32260065.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800" alt="Dr. Aroop Singh" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-6 left-6 right-6 p-6 glass rounded-2xl">
+                            <h3 class="font-display font-bold text-xl mb-1">Dr. Aroop Singh</h3>
+                            <p class="text-xs text-white/60 uppercase tracking-widest">Medical Professional</p>
+                        </div>
+                    </div>
+                    <!-- Stats badge -->
+                    <div class="absolute -top-6 -right-6 bg-teal-500 text-black p-6 rounded-3xl shadow-2xl rotate-12 flex flex-col items-center">
+                        <span class="text-3xl font-black">10k+</span>
+                        <span class="text-[10px] font-bold uppercase">patinets</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Experience Timeline -->
+    <section id="about" class="py-24 px-4 bg-zinc-950/50">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-3xl md:text-5xl font-bold mb-16 font-display text-center">Professional Journey</h2>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="glass p-8 rounded-3xl reveal">
+                    <div class="w-12 h-12 bg-teal-500/10 rounded-xl flex items-center justify-center text-teal-400 mb-6">
+                        <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+                    </div>
+                    <h4 class="text-lg font-bold mb-3">Academic Excellence</h4>
+                    <p class="text-white/40 text-sm leading-relaxed">
+                        Completed medical graduation from Bhopal, building a strong foundation in general medicine and clinical diagnostics.
+                    </p>
+                </div>
+
+                <div class="glass p-8 rounded-3xl reveal">
+                    <div class="w-12 h-12 bg-teal-500/10 rounded-xl flex items-center justify-center text-teal-400 mb-6">
+                        <i data-lucide="hospital" class="w-6 h-6"></i>
+                    </div>
+                    <h4 class="text-lg font-bold mb-3">Multispeciality Experience</h4>
+                    <p class="text-white/40 text-sm leading-relaxed">
+                        Served at Jeevan Jyoti Hospital (Allahabad), Orange City Hospital (Nagpur), and Khobragade Multispeciality Hospital (Nagpur).
+                    </p>
+                </div>
+
+                <div class="glass p-8 rounded-3xl reveal">
+                    <div class="w-12 h-12 bg-teal-500/10 rounded-xl flex items-center justify-center text-teal-400 mb-6">
+                        <i data-lucide="ambulance" class="w-6 h-6"></i>
+                    </div>
+                    <h4 class="text-lg font-bold mb-3">Emergency Response</h4>
+                    <p class="text-white/40 text-sm leading-relaxed">
+                        Extensive experience working with BVG 108 as an Emergency Medical Officer (EMO), handling critical life-saving situations.
+                    </p>
+                </div>
+
+                <div class="glass p-8 rounded-3xl reveal">
+                    <div class="w-12 h-12 bg-teal-500/10 rounded-xl flex items-center justify-center text-teal-400 mb-6">
+                        <i data-lucide="map-pin" class="w-6 h-6"></i>
+                    </div>
+                    <h4 class="text-lg font-bold mb-3">Shraddha Clinic</h4>
+                    <p class="text-white/40 text-sm leading-relaxed">
+                        Dedicatedly practicing at Shraddha Clinic, Seoni, bringing world-class healthcare experience to the local community.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-24 px-4">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-3xl md:text-5xl font-bold mb-16 font-display">Specialized Care</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="glass p-10 rounded-[3rem] reveal text-left group hover:bg-teal-500/5 transition-all">
+                    <div class="w-14 h-14 bg-teal-500 rounded-2xl flex items-center justify-center mb-8 group-hover:rotate-12 transition-transform">
+                        <i data-lucide="stethoscope" class="text-black w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 font-display">General Medicine</h3>
+                    <p class="text-white/50 leading-relaxed mb-6">Diagnosis and treatment of adult health conditions, preventive healthcare, and management of chronic illnesses.</p>
+                    <ul class="space-y-3 text-sm font-medium text-white/40">
+                        <li class="flex items-center space-x-2"><i data-lucide="check" class="w-4 h-4 text-teal-500"></i><span>Fever & Infections</span></li>
+                        <li class="flex items-center space-x-2"><i data-lucide="check" class="w-4 h-4 text-teal-500"></i><span>Blood Pressure & Sugar</span></li>
+                        <li class="flex items-center space-x-2"><i data-lucide="check" class="w-4 h-4 text-teal-500"></i><span>Respiratory Health</span></li>
+                    </ul>
+                </div>
+
+                <div class="glass p-10 rounded-[3rem] reveal text-left group hover:bg-teal-500/5 transition-all">
+                    <div class="w-14 h-14 bg-teal-500 rounded-2xl flex items-center justify-center mb-8 group-hover:rotate-12 transition-transform">
+                        <i data-lucide="sparkles" class="text-black w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 font-display">Skin Specialist</h3>
+                    <p class="text-white/50 leading-relaxed mb-6">Expert dermatological care for clinical skin issues and aesthetic enhancement with high patient satisfaction.</p>
+                    <ul class="space-y-3 text-sm font-medium text-white/40">
+                        <li class="flex items-center space-x-2"><i data-lucide="check" class="w-4 h-4 text-teal-500"></i><span>Acne & Pimples</span></li>
+                        <li class="flex items-center space-x-2"><i data-lucide="check" class="w-4 h-4 text-teal-500"></i><span>Skin Allergy & Rashes</span></li>
+                        <li class="flex items-center space-x-2"><i data-lucide="check" class="w-4 h-4 text-teal-500"></i><span>Pigmentation Removal</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment & Map -->
+    <section id="appointment" class="py-24 px-4 bg-teal-500">
+        <div class="max-w-5xl mx-auto glass !bg-black/90 !border-white/20 p-8 md:p-16 rounded-[3rem] text-white">
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-4xl font-bold mb-8 font-display">Secure Your <br/><span class="text-teal-400 italic">Quick Slot</span></h2>
+                    <form id="wa-form" class="space-y-4">
+                        <input type="text" id="wa-name" required placeholder="Patient's Full Name" class="w-full bg-white/5 border border-white/10 rounded-2xl px-6 py-4 outline-none focus:border-teal-500 transition-all">
+                        <input type="tel" id="wa-phone" required placeholder="Phone Number" class="w-full bg-white/5 border border-white/10 rounded-2xl px-6 py-4 outline-none focus:border-teal-500 transition-all">
+                        <div class="grid grid-cols-2 gap-4">
+                            <input type="date" id="wa-date" required class="bg-white/5 border border-white/10 rounded-2xl px-6 py-4 outline-none focus:border-teal-500 transition-all text-white/60">
+                            <input type="text" id="wa-issue" required placeholder="General/Skin" class="bg-white/5 border border-white/10 rounded-2xl px-6 py-4 outline-none focus:border-teal-500 transition-all">
+                        </div>
+                        <button type="submit" class="w-full bg-teal-500 text-black font-black py-5 rounded-2xl hover:scale-[1.02] transition-all flex items-center justify-center space-x-2">
+                            <span>Book via WhatsApp</span>
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="space-y-8">
+                    <div>
+                        <h4 class="text-teal-400 font-bold uppercase tracking-widest text-sm mb-4">Find Us</h4>
+                        <p class="text-xl font-bold mb-2">Shraddha Clinic</p>
+                        <p class="text-white/60 text-sm leading-relaxed mb-6">
+                            Chhindwara chowk Math Mandir road, near shivaye medical store, opposite Sulabh complex, Adhunik Colony, Seoni, Madhya Pradesh 480661
+                        </p>
+                         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14788.67824644196!2d79.54910369999999!3d22.081340499999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a2ab01118153503%3A0xf264260bb06813f9!2sSHRADDHA%20CLINIC!5e0!3m2!1sen!2sin!4v1782747362862!5m2!1sen!2sin" width="400" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        
+                    </div>
+                    <div class="pt-8 border-t border-white/10">
+                        <p class="text-sm font-bold text-teal-400 mb-2">Emergency Contact</p>
+                        <p class="text-2xl font-black">097135 29653</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/5 px-4 text-center">
+        <p class="text-white/20 text-xs font-medium uppercase tracking-[0.3em] mb-4">© 2024 Shraddha Clinic Seoni — Dr. Aroop Singh</p>
+        <div class="flex justify-center space-x-6 text-white/40">
+            <a href="#" class="hover:text-teal-400 transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+            <a href="#" class="hover:text-teal-400 transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+            <a href="#" class="hover:text-teal-400 transition-colors"><i data-lucide="youtube" class="w-5 h-5"></i></a>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky Buttons -->
+    <div class="fixed bottom-6 left-1/2 -translate-x-1/2 flex items-center space-x-3 z-50 w-[90%] max-w-sm lg:hidden">
+        <a href="tel:09713529653" class="flex-1 bg-white text-black py-4 rounded-2xl font-black text-xs uppercase tracking-widest text-center shadow-2xl">
+            Call Clinic
+        </a>
+        <a href="#appointment" class="flex-1 bg-teal-500 text-black py-4 rounded-2xl font-black text-xs uppercase tracking-widest text-center shadow-2xl">
+            Book Appointment
+        </a>
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        // Reveal on scroll logic
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Form Submission
+        document.getElementById('wa-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('wa-name').value;
+            const phone = document.getElementById('wa-phone').value;
+            const date = document.getElementById('wa-date').value;
+            const issue = document.getElementById('wa-issue').value;
+            
+            const doctorNum = "919713529653";
+            const message = `*Shraddha Clinic Appointment*%0A%0A` +
+                            `*Patient Name:* ${encodeURIComponent(name)}%0A` +
+                            `*Contact:* ${encodeURIComponent(phone)}%0A` +
+                            `*Date:* ${encodeURIComponent(date)}%0A` +
+                            `*Reason:* ${encodeURIComponent(issue)}%0A%0A` +
+                            `_Sent via website booking_`;
+            
+            window.open(`https://wa.me/${doctorNum}?text=${message}`, '_blank');
+        });
+    </script>
+</body>
+</html>
